@@ -1,0 +1,6 @@
+{
+  "alex@antares" = [
+    ../.
+    ./antares
+  ];
+}
