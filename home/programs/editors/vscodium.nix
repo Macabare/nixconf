@@ -12,7 +12,6 @@
         jnoortheen.nix-ide
 
         yy0931.vscode-sqlite3-editor
-        jnoortheen.nix-ide
 
         angular.ng-template
 

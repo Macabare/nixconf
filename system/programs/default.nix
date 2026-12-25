@@ -8,11 +8,9 @@
 
   environment.systemPackages = with pkgs; [
     ghostty
-    git
     wget
     curl
     quickshell
-    vicinae
     xdg-utils
 
     sound-theme-freedesktop

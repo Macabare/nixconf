@@ -34,11 +34,6 @@ in
       "emmet"
     ];
 
-    extraPackages = with pkgs; [
-      nixd
-      nixfmt
-    ];
-
     userSettings = {
       theme = "Catppuccin Mocha";
 

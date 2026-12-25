@@ -10,7 +10,6 @@
   ];
 
   home.packages = with pkgs; [
-    awww
     vesktop
 
     telegram-desktop
